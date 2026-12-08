@@ -52,9 +52,9 @@ export default function ContactPage() {
                     [ 01 ]
                   </p>
                   <div className="flex flex-col gap-1">
-                    <p className="font-mono text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)] text-muted-foreground">Email Support</p>
-                    <a href="mailto:avelinodigitalcompany@gmail.com" className="text-[length:var(--text-body)] text-accent hover:underline font-medium">
-                      avelinodigitalcompany@gmail.com
+                    <p className="font-mono text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)] text-muted-foreground">Phone Support</p>
+                    <a href="tel:3054342127" className="text-[length:var(--text-body)] text-accent hover:underline font-medium">
+                      (305) 434-2127
                     </a>
                   </div>
                 </div>
@@ -62,6 +62,18 @@ export default function ContactPage() {
                 <div className="flex items-start gap-4 border-t border-border/50 pt-5">
                   <p aria-hidden="true" className="whitespace-nowrap font-mono text-[length:var(--text-label)] text-accent pt-0.5">
                     [ 02 ]
+                  </p>
+                  <div className="flex flex-col gap-1">
+                    <p className="font-mono text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)] text-muted-foreground">Email Support</p>
+                    <a href="mailto:avelinodigitalcompany@gmail.com" className="text-[length:var(--text-body)] text-accent hover:underline font-medium break-all">
+                      avelinodigitalcompany@gmail.com
+                    </a>
+                  </div>
+                </div>
+
+                <div className="flex items-start gap-4 border-t border-border/50 pt-5">
+                  <p aria-hidden="true" className="whitespace-nowrap font-mono text-[length:var(--text-label)] text-accent pt-0.5">
+                    [ 03 ]
                   </p>
                   <div className="flex flex-col gap-1">
                     <p className="font-mono text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)] text-muted-foreground">Response Guarantee</p>
@@ -73,7 +85,7 @@ export default function ContactPage() {
 
                 <div className="flex items-start gap-4 border-t border-border/50 pt-5">
                   <p aria-hidden="true" className="whitespace-nowrap font-mono text-[length:var(--text-label)] text-accent pt-0.5">
-                    [ 03 ]
+                    [ 04 ]
                   </p>
                   <div className="flex flex-col gap-1">
                     <p className="font-mono text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)] text-muted-foreground">Operating Hours</p>

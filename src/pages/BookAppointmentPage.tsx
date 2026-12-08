@@ -89,11 +89,19 @@ export default function BookAppointmentPage() {
                 </li>
               </ul>
 
-              <div className="border-t border-border pt-6 flex flex-col gap-2">
-                <p className="font-mono text-[length:var(--text-label)] text-muted-foreground uppercase tracking-[var(--label-tracking)]">Direct Contact Email</p>
-                <a href="mailto:avelinodigitalcompany@gmail.com" className="text-[length:var(--text-small)] text-accent hover:underline transition-colors">
-                  avelinodigitalcompany@gmail.com
-                </a>
+              <div className="border-t border-border pt-6 flex flex-col gap-3">
+                <div className="flex flex-col gap-1">
+                  <p className="font-mono text-[length:var(--text-label)] text-muted-foreground uppercase tracking-[var(--label-tracking)]">Direct Phone</p>
+                  <a href="tel:3054342127" className="text-[length:var(--text-small)] text-accent hover:underline transition-colors font-medium">
+                    (305) 434-2127
+                  </a>
+                </div>
+                <div className="flex flex-col gap-1">
+                  <p className="font-mono text-[length:var(--text-label)] text-muted-foreground uppercase tracking-[var(--label-tracking)]">Direct Email</p>
+                  <a href="mailto:avelinodigitalcompany@gmail.com" className="text-[length:var(--text-small)] text-accent hover:underline transition-colors font-medium break-all">
+                    avelinodigitalcompany@gmail.com
+                  </a>
+                </div>
               </div>
             </div>
           </div>
