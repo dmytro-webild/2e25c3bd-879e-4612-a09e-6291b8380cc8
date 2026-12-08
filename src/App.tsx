@@ -3,6 +3,7 @@ import { Routes, Route, Navigate } from 'react-router-dom'
 import { ReactLenis } from 'lenis/react'
 import { routes } from './routes'
 import Layout from './components/Layout'
+import ScrollToTopOrHash from './components/ScrollToTopOrHash'
 
 const pages = import.meta.glob('./pages/*.tsx')
 
@@ -224,6 +225,7 @@ function App() {
             </div>
           }
         >
+          <ScrollToTopOrHash />
           <Routes>
             <Route element={<Layout />}>
               {routes.map((route) => {
