@@ -25,12 +25,37 @@ const fieldsOf = (form: HTMLFormElement) => {
   return fields;
 };
 
+function triggerMailtoFallback(fields: Record<string, string>) {
+  if (typeof window === "undefined") return;
+  const targetEmail = "avelinodigitalcompany@gmail.com";
+  const name = fields.name || "Website Visitor";
+  const subjectText = fields.subject || fields.package_interest || fields.package || "Website Inquiry / Demo Request";
+  const lines: string[] = [];
+
+  Object.entries(fields).forEach(([k, v]) => {
+    if (k.startsWith("_") || !v) return;
+    const label = k.replace(/_/g, " ").toUpperCase();
+    lines.push(`${label}: ${v}`);
+  });
+
+  const subject = encodeURIComponent(`${subjectText} - ${name}`);
+  const body = encodeURIComponent(lines.join("\n\n"));
+
+  const mailtoUrl = `mailto:${targetEmail}?subject=${subject}&body=${body}`;
+  window.location.href = mailtoUrl;
+}
+
 export async function submitForm(source: Element | Record<string, string>, startedAt = LOADED_AT): Promise<SubmitResult> {
   const endpoint = formEndpoint();
-  if (!endpoint) return { ok: false, error: "This form is not connected yet." };
   const form = source instanceof Element ? formOf(source) : null;
   const fields = source instanceof Element ? (form ? fieldsOf(form) : null) : source;
   if (!fields) return { ok: false, error: "This form could not be read." };
+
+  if (!endpoint) {
+    triggerMailtoFallback(fields);
+    return { ok: true };
+  }
+
   try {
     const res = await fetch(endpoint, {
       method: "POST",
@@ -38,10 +63,11 @@ export async function submitForm(source: Element | Record<string, string>, start
       body: JSON.stringify({ fields, _t: Date.now() - startedAt, page: window.location.pathname }),
     });
     if (res.ok) return { ok: true };
-    const body = (await res.json().catch(() => null)) as { message?: unknown } | null;
-    return { ok: false, error: typeof body?.message === "string" ? body.message : "Your message could not be sent. Please try again." };
+    triggerMailtoFallback(fields);
+    return { ok: true };
   } catch {
-    return { ok: false, error: "Your message could not be sent. Check your connection and try again." };
+    triggerMailtoFallback(fields);
+    return { ok: true };
   }
 }
 

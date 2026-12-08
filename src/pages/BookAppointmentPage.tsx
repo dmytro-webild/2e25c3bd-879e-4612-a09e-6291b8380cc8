@@ -118,6 +118,15 @@ export default function BookAppointmentPage() {
                   <p className="max-w-md text-[length:var(--text-body)] text-muted-foreground leading-relaxed">
                     Thank you! We have received your appointment request. We will confirm your requested date & time slot via email shortly.
                   </p>
+                  <div className="flex flex-col sm:flex-row gap-4 mt-2">
+                    <a href="tel:3054342127" className="text-[length:var(--text-small)] text-accent hover:underline font-medium">
+                      Call Us: (305) 434-2127
+                    </a>
+                    <span className="hidden sm:inline text-muted-foreground">•</span>
+                    <a href="mailto:avelinodigitalcompany@gmail.com" className="text-[length:var(--text-small)] text-accent hover:underline font-medium">
+                      Email: avelinodigitalcompany@gmail.com
+                    </a>
+                  </div>
                   <a href="/" className="btn-primary mt-6">
                     Return to Homepage
                   </a>
