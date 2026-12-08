@@ -78,11 +78,19 @@ export default function FreeDemoPage() {
                 </li>
               </ul>
 
-              <div className="border-t border-border pt-6 flex flex-col gap-2">
-                <p className="font-mono text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)] text-muted-foreground">Direct Contact Support</p>
-                <a href="mailto:avelinodigitalcompany@gmail.com" className="text-[length:var(--text-small)] text-accent hover:underline transition-colors">
-                  avelinodigitalcompany@gmail.com
-                </a>
+              <div className="border-t border-border pt-6 flex flex-col gap-3">
+                <div className="flex flex-col gap-1">
+                  <p className="font-mono text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)] text-muted-foreground">Direct Phone Support</p>
+                  <a href="tel:3054342127" className="text-[length:var(--text-small)] text-accent hover:underline transition-colors font-medium">
+                    (305) 434-2127
+                  </a>
+                </div>
+                <div className="flex flex-col gap-1">
+                  <p className="font-mono text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)] text-muted-foreground">Direct Email Support</p>
+                  <a href="mailto:avelinodigitalcompany@gmail.com" className="text-[length:var(--text-small)] text-accent hover:underline transition-colors font-medium break-all">
+                    avelinodigitalcompany@gmail.com
+                  </a>
+                </div>
               </div>
             </div>
           </div>

@@ -102,6 +102,10 @@ export default function Layout() {
                   href: "/contact"
                 },
                 {
+                  text: "(305) 434-2127",
+                  href: "tel:3054342127"
+                },
+                {
                   text: "avelinodigitalcompany@gmail.com",
                   href: "mailto:avelinodigitalcompany@gmail.com"
                 },

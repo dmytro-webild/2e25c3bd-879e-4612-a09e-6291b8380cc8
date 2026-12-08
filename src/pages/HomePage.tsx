@@ -251,14 +251,17 @@ export default function HomePage() {
 
       <div id="contact" data-webild-section="ContactInlineField" data-webild-section-id="ContactInlineField-1" data-section="contact">
         <ContactInlineField
-          title="Get your free demo"
+          title="Contact Us & Request Your Free Demo"
+          subtitle="Have questions or want a custom preview? Call, email, or request your free demo below."
           namePlaceholder="Your name"
           emailPlaceholder="Your email"
           buttonText="Request demo"
+          phone="(305) 434-2127"
+          email="avelinodigitalcompany@gmail.com"
           successText="Thank you! We will send your free custom website demo shortly."
           errorText="Please enter a valid email address to request your free demo."
           sendingText="Sending..."
-          sendErrorText="Something went wrong. Please try again or call (."
+          sendErrorText="Something went wrong. Please try again or call (305) 434-2127."
         />
       </div>
     </>
