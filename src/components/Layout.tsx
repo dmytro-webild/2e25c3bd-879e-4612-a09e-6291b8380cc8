@@ -11,28 +11,28 @@ export default function Layout() {
           navItems={[
             {
               name: "Home",
-              href: "#home"
+              href: "/#home"
             },
             {
               name: "Services",
-              href: "#services"
-            },
-            {
-              name: "Pricing",
-              href: "#pricing"
+              href: "/#services"
             },
             {
               name: "Process",
-              href: "#process"
+              href: "/#process"
             },
             {
-              name: "FAQ",
-              href: "#faq"
+              name: "Packages",
+              href: "/#pricing"
+            },
+            {
+              name: "Connect",
+              href: "/#contact"
             }
           ]}
           primaryButton={{
             text: "Free Demo",
-            href: "#contact"
+            href: "/free-demo"
           }}
         />
       </header>
@@ -49,19 +49,23 @@ export default function Layout() {
               links: [
                 {
                   text: "Home",
-                  href: "#home"
+                  href: "/#home"
                 },
                 {
                   text: "Services",
-                  href: "#services"
+                  href: "/#services"
                 },
                 {
                   text: "Pricing Packages",
-                  href: "#pricing"
+                  href: "/#pricing"
                 },
                 {
                   text: "Four-Step Process",
-                  href: "#process"
+                  href: "/#process"
+                },
+                {
+                  text: "FAQ",
+                  href: "/#faq"
                 }
               ]
             },
@@ -70,15 +74,19 @@ export default function Layout() {
               links: [
                 {
                   text: "Starter ($495)",
-                  href: "#pricing"
+                  href: "/book-appointment?package=starter"
                 },
                 {
                   text: "Professional ($995)",
-                  href: "#pricing"
+                  href: "/book-appointment?package=professional"
                 },
                 {
                   text: "Premium ($1,995)",
-                  href: "#pricing"
+                  href: "/book-appointment?package=premium"
+                },
+                {
+                  text: "Book Appointment",
+                  href: "/book-appointment"
                 }
               ]
             },
@@ -87,7 +95,11 @@ export default function Layout() {
               links: [
                 {
                   text: "Request Free Demo",
-                  href: "#contact"
+                  href: "/free-demo"
+                },
+                {
+                  text: "Contact Us",
+                  href: "/contact"
                 },
                 {
                   text: "avelinodigitalcompany@gmail.com",
@@ -95,7 +107,7 @@ export default function Layout() {
                 },
                 {
                   text: "Client Reviews",
-                  href: "#testimonial"
+                  href: "/#testimonial"
                 }
               ]
             }

@@ -34,7 +34,7 @@ export default function HomePage() {
           ]}
           primaryButton={{
             text: "Get Free Demo",
-            href: "#contact"
+            href: "/free-demo"
           }}
           introDelay={1.4}
         />
@@ -111,7 +111,7 @@ export default function HomePage() {
               ],
               button: {
                 text: "Book Starter",
-                href: "#contact"
+                href: "/book-appointment?package=starter"
               }
             },
             {
@@ -128,7 +128,7 @@ export default function HomePage() {
               ],
               button: {
                 text: "Book Professional",
-                href: "#contact"
+                href: "/book-appointment?package=professional"
               }
             },
             {
@@ -145,7 +145,7 @@ export default function HomePage() {
               ],
               button: {
                 text: "Book Premium",
-                href: "#contact"
+                href: "/book-appointment?package=premium"
               }
             }
           ]}
